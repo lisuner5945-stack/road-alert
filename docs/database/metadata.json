@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "database_version": "2026-12-31T08:37:28Z",
-  "generated_at": "2026-12-31T08:37:28Z",
+  "database_version": "2027-01-01T08:35:15Z",
+  "generated_at": "2027-01-01T08:35:15Z",
   "source": "OpenStreetMap",
   "license": "ODbL",
-  "camera_count": 10726,
-  "sha256": "d2d65bf056911e3ae67064484ad51ace04f72af6494ae950ba79ea04420b32f3",
+  "camera_count": 14569,
+  "sha256": "b5d9f065045dbef6511df8c0dea97bb43ba3d915718836c6fec3a5bfa0a2e601",
   "download_url": "https://raw.githubusercontent.com/lisuner5945-stack/road-alert/main/database/camera_database.json.gz",
   "failed_regions": []
 }
